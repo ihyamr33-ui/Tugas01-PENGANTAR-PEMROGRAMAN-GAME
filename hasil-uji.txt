@@ -1,0 +1,3 @@
+Hasil uji headless Space Shooter
+600 frame tanpa crash, semua uji lulus.
+Skor mencapai 40 selama pengujian.
